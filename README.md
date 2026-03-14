@@ -14,7 +14,7 @@ The analysis was designed to decode the complex relationship between customer de
 
 ### Data Cleaning and Preprocessing
 
-- Categorized continuous age values into life-stage groups: **Teenager, Young Adult, Adult, Middle-Aged, Senior, and Elderly**.
+- Categorized continuous age values into life-stage groups: **Teenager, Young Adult, Adult, Middle-Aged Adult, Senior Adult, and Elderly**.
 - Prepared grouped views of the dataset to make cost and risk trends easier to visualize and interpret.
 
 ### Analysis
@@ -32,11 +32,11 @@ The analysis was designed to decode the complex relationship between customer de
 
 ### 1. Smoker Premium
 
-Smoking status emerged as the strongest driver of higher insurance charges. Gender distribution was relatively balanced overall, but the smoking population skewed more male, which increased the risk profile for that segment.
+Smoking status emerged as the strongest driver of higher insurance charges. Gender distribution was relatively balanced overall, but the smoking population skewed more male in the notebook output, with **159 male smokers** versus **115 female smokers**.
 
 ### 2. BMI and Regional Cost Patterns
 
-The **Southeast** region recorded the highest total charges. This appears to align with the region also showing the highest average BMI, suggesting a meaningful relationship between regional health indicators and insurance liability.
+The **Southeast** region recorded the highest total charges at **$5,363,689.76**. It also showed the highest average BMI at **33.36**, suggesting a meaningful relationship between regional health indicators and insurance liability.
 
 ### 3. The Children Paradox
 
@@ -44,12 +44,13 @@ An inverse relationship appeared between number of children and insurance charge
 
 ### 4. Age Dynamics
 
-Most policyholders were concentrated in the **Young to Middle-Aged** categories, but average BMI peaked in the **Senior** and **Elderly** groups at **31.66 to 31.79**. These groups may represent strong candidates for health-intervention or targeted wellness campaigns.
+Most policyholders were concentrated in the **Young Adult** and **Middle-Aged Adult** categories. In the smoker-focused age analysis, average BMI peaked in the **Senior Adult** and **Elderly** groups at **31.66** and **31.79**, respectively. In the overall age-category BMI view, the highest averages appeared in **Senior Adult** and **Elderly** as well, at approximately **31.51** and **32.02**. These groups may represent strong candidates for health-intervention or targeted wellness campaigns.
 
 ## Tools Used
 
 - **Language:** Python (Google Colab)
-- **Libraries:** Pandas, Matplotlib, Seaborn
+- **Libraries:** Pandas, Matplotlib, Seaborn, ydata-profiling
+- **Notebook utilities:** Jupyter widgets extension for interactive profiling output
 
 ## Project File
 
@@ -57,4 +58,4 @@ Most policyholders were concentrated in the **Young to Middle-Aged** categories,
 
 ## Summary
 
-This project shows that insurance charges are driven most heavily by smoking behavior, BMI, age, and regional health patterns. The findings provide a practical foundation for pricing strategy, customer segmentation, and preventive health initiatives.
+This project shows that insurance charges are driven most heavily by smoking behavior, BMI, age, and regional health patterns. The notebook also points to an inverse relationship between number of children and charges, which may be useful for family-oriented pricing or product strategy. Overall, the findings provide a practical foundation for pricing strategy, customer segmentation, and preventive health initiatives.
